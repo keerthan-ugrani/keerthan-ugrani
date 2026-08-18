@@ -18,6 +18,7 @@ Passionate about applying machine learning and LLMs to solve real-world industri
 
 ## 💼 Experience
 
+- **AI Data Engineer** @ **Nexenstial-Freelance** 🚛 — Deutschland *(06/2025 – Present)*
 - **Master's Thesis Student** @ **Daimler Truck AG** 🚛 — Deutschland *(11/2024 – 04/2025)*
 - **Data Analytics Intern** @ **Daimler Truck AG** 🚛 — Deutschland *(05/2024 – 10/2024)*
 - **Student Research Assistant** @ **Fraunhofer IPA** 🔬 — Deutschland *(10/2023 – 03/2024)*
